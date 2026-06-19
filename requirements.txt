@@ -1,0 +1,9 @@
+gradio
+openai
+SpeechRecognition
+pydub
+gTTS
+python-dotenv
+requests
+fpdf2
+streamlit
